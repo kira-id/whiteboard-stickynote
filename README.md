@@ -1,4 +1,4 @@
-# Interactive Digital Whiteboard with Sticky Notes
+# Digital Whiteboard with Draggable Sticky Notes
 
 A Flutter-based whiteboard app that lets you create, drag, and customize sticky notes on a digital canvas. Perfect for brainstorming, task management, and visual organization.
 
