@@ -1,47 +1,43 @@
-# Aisha
+# whiteboard-stickynote
 
-Aisha is a Flutter application that provides a simple, interactive sticky note experience. Users can tap anywhere on the screen to create a new sticky note.
+## Overview
 
-## Key Features
+This repository contains the source code and related files for the project above.
 
-- **Interactive Sticky Notes**: Tap anywhere on the screen to create a new sticky note.
-- **Customizable**: Sticky notes can be customized in terms of size and color.
-- **Cross-Platform**: Available on Android, iOS, Linux, macOS, and Windows.
+## Install
 
-## Installation
+Follow the appropriate setup for the language/tooling used in this repository. See `package.json`, `pyproject.toml`, `requirements.txt`, `Cargo.toml`, `go.mod`, `Dockerfile`, or `Makefile` if present.
 
-### Prerequisites
+## Quick start
 
-- Flutter SDK: [Install Flutter](https://docs.flutter.dev/get-started/install)
-- Git
+Identify the entrypoint for this repo (for example a CLI, a server, or a library) and run it using the project tooling.
 
-### Steps
+## Usage
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/aisha.git
-   cd aisha
-   ```
+Add usage examples once the main commands/API are identified.
 
-2. Install dependencies:
-   ```bash
-   flutter pub get
-   ```
+## Configuration
 
-3. Run the app:
-   ```bash
-   flutter run
-   ```
+- Check for `.env.example`, config files, or documented environment variables.
 
-## Quick Start
+## Development
 
-To quickly get started with Aisha, follow these steps:
+- Follow the Install steps.
+- Run formatting and linting if configured.
 
-1. Launch the app on your preferred device or emulator.
-2. Tap anywhere on the screen to create a new sticky note.
-3. Customize the sticky note by adjusting its size and color.
+## Testing
 
-## Usage Examples
+Run the test command for the stack used in this repo (for example `npm test`, `pytest`, `cargo test`, or `go test ./...`).
 
-### Creating a Sticky Note
+## Troubleshooting
 
+- Verify runtime/tool versions.
+- Check logs and error output.
+
+## Contributing
+
+Open issues and pull requests are welcome. If `CONTRIBUTING.md` exists, follow it.
+
+## License
+
+This project is licensed under the Apache License 2.0. See `LICENSE`.
