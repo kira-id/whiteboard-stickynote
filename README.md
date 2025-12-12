@@ -1,14 +1,14 @@
-# Flutter Sticky Note Whiteboard
+# Interactive Digital Whiteboard with Sticky Notes
 
-A simple, interactive whiteboard app built with Flutter that lets you create, drag, and customize sticky notes on a digital canvas.
+A Flutter-based whiteboard app that lets you create, drag, and customize sticky notes on a digital canvas. Perfect for brainstorming, task management, and visual organization.
 
-## Why this repo
+## Why This Repository
 
-This project provides a lightweight, visual way to organize thoughts, tasks, or ideas without complex setup. It’s ideal for users who want a quick, intuitive way to jot down and arrange notes on a digital whiteboard.
+This project offers a lightweight, intuitive way to organize thoughts, tasks, or ideas without complex setup. It's designed for users who want a quick, visual way to jot down and arrange notes on a digital whiteboard.
 
 ## Background
 
-This solution fits scenarios where users need a simple, visual way to organize information—such as brainstorming sessions, task planning, or collaborative whiteboarding. The app focuses on simplicity and ease of use, making it accessible for both personal and team use.
+This solution is ideal for scenarios where users need a simple, visual way to organize information—such as brainstorming sessions, task planning, or collaborative whiteboarding. The app emphasizes simplicity and ease of use, making it accessible for both personal and team use.
 
 ## Use Cases
 
